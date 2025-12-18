@@ -30,7 +30,7 @@
     "eslint-plugin-storybook": "^0.6.11",
     "postcss": "^8.4.23",
     "serve": "^14.2.0",
-    "storybook": "^7.0.6",
+    "storybook": "^7.6.21",
     "tailwindcss": "^3.3.1",
     "typescript": "^5.0.4",
     "vite": "^4.3.1"
